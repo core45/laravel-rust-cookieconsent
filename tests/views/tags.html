@@ -1,0 +1,5 @@
+{{ cookiescript("analytics", "https://example.com/a.js?x=1&y=2") }}
+{% filter cookiescript("marketing", {"data-service": "ads"}) %}console.log("hi");{% endfilter %}
+{{ cookie_preferences("Change", {"class": "btn", "onclick": "x()", "data-cc": "nope", "disabled": true, "hidden": false}) }}
+{{ iframe("youtube", "abc\"def", {"autoscale": true, "ratio": "16:9"}) }}
+{{ cookieconsent_iframemanager() }}

@@ -1,0 +1,29 @@
+[package]
+name = "laravel-rust-cookieconsent"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "GDPR cookie consent banner, consent log and consent middleware for Laravel for Rust."
+license = "MIT"
+publish = false
+include = ["src/**", "public/**", "resources/**", "database/**", "build.rs", "Cargo.toml", "README.md", "LICENSE.md"]
+
+[lib]
+name = "cookieconsent"
+
+[features]
+default = ["minijinja"]
+# Template functions (`cookieconsent_scripts()`, `consent(..)`, ...) for MiniJinja views.
+# Inertia-only apps that render nothing through MiniJinja can turn this off.
+minijinja = ["laravel-rust/minijinja"]
+
+[dependencies]
+laravel-rust = { version = "0.2", default-features = false, features = ["database"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+hex = "0.4"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2", default-features = false, features = ["database-sqlite", "minijinja"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
