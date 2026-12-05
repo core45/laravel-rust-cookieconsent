@@ -5,11 +5,18 @@ edition = "2024"
 rust-version = "1.99"
 description = "GDPR cookie consent banner, consent log and consent middleware for Laravel for Rust."
 license = "MIT"
-publish = false
+repository = "https://github.com/core45/laravel-rust-cookieconsent"
+readme = "README.md"
+keywords = ["laravel", "cookie-consent", "gdpr", "cookies", "web"]
+categories = ["web-programming", "web-programming::http-server"]
 include = ["src/**", "public/**", "resources/**", "database/**", "build.rs", "Cargo.toml", "README.md", "LICENSE.md"]
 
 [lib]
 name = "cookieconsent"
+
+# laravel-rust 0.2 needs a database driver to compile; apps bring their own.
+[package.metadata.docs.rs]
+features = ["laravel-rust/database-sqlite"]
 
 [features]
 default = ["minijinja"]

@@ -5,8 +5,10 @@ Cookie consent for [Laravel for Rust](https://github.com/laravel/laravel-rust) 0
 ## Installation
 
 ```shell
-cargo add --path ../laravel-rust-cookieconsent
+cargo add laravel-rust-cookieconsent
 ```
+
+The library is imported as `cookieconsent`.
 
 Register the provider in `src/app.rs`. Add `LinkUsers` too if consent log rows should record the signed-in user. It must come **after** `CookieConsentServiceProvider`, or the main provider replaces it and `user_id` stays `NULL`:
 
