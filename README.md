@@ -2,6 +2,8 @@
 
 Cookie consent for [Laravel for Rust](https://github.com/laravel/laravel-rust) 0.2: the [orestbida/cookieconsent](https://cookieconsent.orestbida.com) banner, server-side consent checks, click-to-load embeds, and an append-only consent log. A Rust port of the PHP package `core45/laravel-cookieconsent`.
 
+Community package, not affiliated with Laravel.
+
 ## Installation
 
 ```shell
